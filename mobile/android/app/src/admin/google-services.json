@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "115041911252",
+    "project_id": "snackymap",
+    "storage_bucket": "snackymap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115041911252:android:e8a16ce82ef28dd2a39641",
+        "android_client_info": {
+          "package_name": "com.snackymap.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "115041911252-8qpijjjvaq6k718cga2de1vh1u23vj1b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6aYe40K8naZVplNGTmd6utMbQMPbVCeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "115041911252-8qpijjjvaq6k718cga2de1vh1u23vj1b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115041911252:android:32e702abe40a2368a39641",
+        "android_client_info": {
+          "package_name": "com.snackymap.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "115041911252-8qpijjjvaq6k718cga2de1vh1u23vj1b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6aYe40K8naZVplNGTmd6utMbQMPbVCeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "115041911252-8qpijjjvaq6k718cga2de1vh1u23vj1b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
